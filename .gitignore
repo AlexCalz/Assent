@@ -1,0 +1,20 @@
+.DS_Store
+node_modules/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+
+# Mac app build intermediates. The downloadable disk image is downloads/*.dmg.
+macos/.build/
+
+# demo recording output
+demo/video/
+*.webm
+demo/out/
+*.pdf
+*.mp4

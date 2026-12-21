@@ -8,8 +8,27 @@ Investigation tools tell you what is wrong. Assent decides **who may act**, unde
 
 **Alex Calzada** · Copyright © 2026 · see [LICENSE](LICENSE)
 
-> This public repository documents the concept and shows the control plane.
-> The working implementation is private.
+## Download for Mac
+
+[Assent 0.1.0 for Apple silicon](downloads/Assent-0.1.0-mac-apple-silicon.dmg)
+
+Apple silicon (M1 or later) and macOS 13 or later. The disk image is the app: no Python install and no account. It opens the control plane on this machine, with the demo environment already loaded.
+
+1. Open the disk image.
+2. Drag **Assent** into Applications.
+3. Open Assent from Applications.
+
+The first time you open it, macOS will say it cannot verify the developer, because this build is not notarized. Control-click Assent, choose **Open**, then **Open**. If macOS instead says the app is damaged, run this in Terminal and open it again:
+
+```bash
+xattr -cr /Applications/Assent.app
+```
+
+macOS may also say that AssentServer can run in the background. That process is the control plane. It is not a login item, and it stops when you quit Assent. If macOS asks to find devices on your local network, choose **Don't Allow**. Assent only talks to itself on this Mac.
+
+Quit from the Assent menu or with Command-Q. That stops the local control plane.
+
+The checksum for this disk image is in [downloads/SHA256SUMS](downloads/SHA256SUMS). To rebuild it: `macos/build-mac-app.sh` (needs [uv](https://docs.astral.sh/uv/) and the Xcode command line tools).
 
 ---
 
